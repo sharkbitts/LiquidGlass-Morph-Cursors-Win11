@@ -1,0 +1,52 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur, Scheme.Txt
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+Scheme.Txt = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%Cross%,%10%\%CUR_DIR%\%Text%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%Unavailiable%,%10%\%CUR_DIR%\%Vert%,%10%\%CUR_DIR%\%Horz%,%10%\%CUR_DIR%\%Dgn1%,%10%\%CUR_DIR%\%Dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+"Normal.ani"
+"Help.ani"
+"Work.ani"
+"Busy.ani"
+"Cross.ani"
+"Text.ani"
+"Pen.ani"
+"Unavailable.ani"
+"Vert.ani"
+"Horz.ani"
+"Dgn1.ani"
+"Dgn2.ani"
+"Move.ani"
+"Alternate.ani"
+"Link.ani"
+
+[Scheme.Txt]
+"README.txt"
+
+[Strings]
+CUR_DIR       = "Cursors\LiquidGlassMorph"
+SCHEME_NAME   = "Liquid Glass Morph (Animated)"
+pointer       = "Normal.ani"
+help          = "Help.ani"
+work          = "Work.ani"
+busy          = "Busy.ani"
+Cross         = "Cross.ani"
+Text          = "Text.ani"
+Hand          = "Pen.ani"
+Unavailiable  = "Unavailable.ani"
+Vert          = "Vert.ani"
+Horz          = "Horz.ani"
+Dgn1          = "Dgn1.ani"
+Dgn2          = "Dgn2.ani"
+move          = "Move.ani"
+alternate     = "Alternate.ani"
+link          = "Link.ani"
